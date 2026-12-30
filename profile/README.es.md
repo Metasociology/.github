@@ -8,16 +8,21 @@ En Metasociology llamamos a esta cuestión «[**El problema wom**](https://githu
 
 Imaginemos que en una comunidad se repite la misma escena. Dos personas cometen la misma falta y solo recibe una sanción quien la reconoce y pide disculpas. Con el tiempo se imponen menos sanciones. ¿Se cometen menos faltas o se ha aprendido a ocultarlas mejor?
 
-Supongamos que alguien estudia esos registros y concluye que la medida funciona. Las autoridades se apoyan en ese estudio para endurecer las sanciones. El propio estudio puede influir ahora en cómo se comportarán las personas la próxima vez que cometan una falta.
+Supongamos que alguien estudia esos registros y concluye que la medida funciona. ¿Qué pasaría si las autoridades se apoyaran en ese estudio para endurecer las sanciones? El propio estudio podría influir en cómo se comportarán las personas la próxima vez que cometan una falta.
 
 ## Cuatro formas de investigar un mismo problema
 
-- En [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.es.md) examinamos qué se puede deducir de los registros. ¿Qué más habría que observar para saber si disminuyeron las faltas o solo las que salieron a la luz?
-- En [**wom**](https://github.com/Metasociology/wom/blob/main/README.es.md) estudiamos cómo expresar en código los supuestos de un razonamiento. Si dejamos de suponer que la probabilidad de que una falta salga a la luz sigue siendo la misma, ¿qué conclusiones debemos revisar?
-- En [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) rastreamos cómo se citan las afirmaciones de un artículo en estudios posteriores. ¿Cuántos de los que citan el artículo original ponen a prueba la eficacia de la medida con datos independientes?
-- En [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) investigamos qué dicen las personas y en qué circunstancias. ¿En qué circunstancias y ante quién se reconoce una falta? ¿Cuándo se niega o se guarda silencio?
+En [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.es.md) traducimos a código el razonamiento de estudios ya publicados en ciencias sociales para comprobar cómo llegaron los investigadores a sus conclusiones a partir de lo que observaron. En el ejemplo anterior, los registros muestran que se impusieron menos sanciones. ¿Basta ese dato para concluir que se cometieron menos faltas?
 
-La respuesta a esta última pregunta puede cambiar nuestra manera de interpretar los registros iniciales.
+Para expresar ese razonamiento en código tenemos que precisar los supuestos del estudio. Imaginemos que se dio por hecho que la probabilidad de que alguien reconociera su falta seguía siendo la misma. Aun si descartamos ese supuesto, sigue siendo cierto que se impusieron menos sanciones. ¿Podemos seguir concluyendo que se cometieron menos faltas?
+
+Para responder, necesitamos saber de qué supuestos depende cada conclusión. Estamos diseñando [**wom**](https://github.com/Metasociology/wom/blob/main/README.es.md), un lenguaje de programación para la investigación en ciencias sociales con el que buscamos registrar esas relaciones en el código e identificar qué conclusiones habrá que revisar cuando cambie un supuesto.
+
+Al citar la conclusión del primer artículo, otros estudios pueden adoptar también sus supuestos. En [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md) examinamos qué artículos citan a cuáles y cuánto se parecen sus contenidos. De los artículos que afirman que la medida funcionó, ¿cuántos repitieron la conclusión inicial y cuántos pusieron a prueba la eficacia de la medida con datos nuevos?
+
+Si las autoridades se apoyan en esos estudios para endurecer las sanciones, conviene volver al supuesto inicial. Quien ve una y otra vez que solo se sanciona a quien reconoce su falta, ¿seguirá admitiendo las suyas con la misma facilidad que antes? En [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.es.md) estudiamos cómo influyen la psicología de las personas y su entorno social en lo que dicen y escriben.
+
+Si la gente oculta sus faltas con mayor frecuencia, el número de sanciones puede disminuir aún más aunque se cometan tantas faltas como antes. En este caso, la conclusión del primer estudio cambia la política de sanciones y ese cambio modifica los registros que leerá quien investigue después.
 
 ---
 

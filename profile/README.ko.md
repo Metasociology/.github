@@ -12,12 +12,17 @@ Metasociology에서는 이 물음을 ‘[**wom 문제**](https://github.com/Meta
 
 ## 하나의 문제를 다루는 네 연구
 
-- [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.ko.md)에서는 기록에서 무엇을 알아낼 수 있는지 따진다. 실제로 잘못이 줄었는지, 드러나는 잘못만 줄었는지 구별하려면 무엇을 더 관측해야 할까?
-- [**wom**](https://github.com/Metasociology/wom/blob/main/README.ko.md)에서는 추론에 쓰인 가정을 코드로 표현하는 방법을 연구한다. 잘못이 드러날 가능성이 예전과 같다는 가정을 거두면 어떤 결론을 다시 검토해야 할까?
-- [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md)에서는 논문의 주장이 후속 연구에 어떻게 인용되는지 추적한다. 처음 논문을 인용한 연구 중 제도에 효과가 있다는 주장을 독립적인 증거로 검증한 연구는 몇 편일까?
-- [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)에서는 사람이 어떤 조건에서 무엇을 말하는지 살핀다. 사람들은 어떤 상황에서 누구 앞에 있을 때 잘못을 인정하고, 언제 부인하거나 침묵할까?
+[**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.ko.md)에서는 기존 사회과학 논문을 읽고, 연구자가 관측한 사실에서 결론을 이끌어 내는 과정을 코드로 옮겨 검증한다. 앞선 사례에서 연구자가 기록으로 확인한 사실은 처벌 건수가 줄었다는 것이다. 여기서 사람들이 잘못을 덜 저지르게 됐다는 결론까지 내릴 수 있을까?
 
-마지막 질문의 답에 따라 처음의 처벌 기록을 해석하는 방식도 달라질 수 있다.
+이 추론을 코드로 옮기려면 연구자가 무엇을 가정했는지 밝혀야 한다. 가령 사람들이 자기 잘못을 인정할 가능성이 예전과 같다고 가정해 보자. 이 가정을 거둬도 처벌 건수가 줄었다는 사실은 그대로다. 실제로 잘못이 줄었다는 결론도 여전히 성립할까?
+
+이런 질문에 답하려면 어떤 결론이 어떤 가정에 의존하는지 알아야 한다. 우리는 그 관계를 코드로 기록하고 가정이 바뀔 때 다시 검토할 결론을 찾을 수 있도록 사회과학 연구용 프로그래밍 언어 [**wom**](https://github.com/Metasociology/wom/blob/main/README.ko.md)을 설계하고 있다.
+
+처음 논문의 결론을 다른 논문들이 인용하면 그 가정까지 그대로 이어질 수 있다. [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md)에서는 어떤 논문이 어떤 논문을 인용했는지, 연구 내용은 서로 얼마나 비슷한지 비교한다. 제도에 효과가 있다고 쓴 논문들 가운데 몇 편이 첫 논문의 결론을 되풀이했고, 몇 편이 새로운 자료로 그 효과를 직접 검증했을까?
+
+그 연구들을 근거로 처벌이 더 무거워지면, 처음에 세운 가정부터 다시 따져 봐야 한다. 잘못을 인정한 사람만 처벌받는 모습을 거듭 본 사람들은 여전히 예전만큼 선뜻 자기 잘못을 인정할까? [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.ko.md)에서는 사람의 심리와 사회적 환경이 말과 글에 어떤 영향을 미치는지 연구한다.
+
+사람들이 잘못을 더 자주 숨기면 실제로 잘못을 저지른 횟수가 그대로여도 처벌 건수는 더 줄어들 수 있다. 처음 논문의 결론이 제도를 바꾸고, 달라진 제도가 다음 연구자가 읽을 기록을 바꾼 셈이다.
 
 ---
 

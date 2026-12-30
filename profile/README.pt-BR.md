@@ -8,16 +8,21 @@ Na Metasociology, chamamos essa questão de “[**O problema wom**](https://gith
 
 Imagine que, em uma comunidade, as pessoas vejam a mesma cena se repetir. Duas pessoas cometem a mesma falta e só quem a admite e pede desculpas recebe uma punição. Com o tempo, o número de punições cai. As pessoas passaram a cometer menos faltas ou aprenderam a escondê-las melhor?
 
-Suponha que um pesquisador examine esses registros e conclua que a medida funciona. As autoridades usam o estudo para justificar punições mais severas. Agora o próprio estudo pode influenciar a maneira como as pessoas vão agir da próxima vez que cometerem uma falta.
+Suponha que um pesquisador examine esses registros e conclua que a medida funciona. E se as autoridades usassem o estudo para justificar punições mais severas? O próprio estudo poderia influenciar a maneira como as pessoas vão agir da próxima vez que cometerem uma falta.
 
 ## Quatro maneiras de investigar o mesmo problema
 
-- Em [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md), examinamos o que se pode inferir dos registros. O que mais precisamos observar para saber se houve menos faltas ou se apenas diminuiu o número de faltas que vieram à tona?
-- Em [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md), estudamos como expressar em código as premissas de um raciocínio. Se deixarmos de supor que a probabilidade de uma falta vir à tona continua a mesma, quais conclusões precisamos rever?
-- Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), acompanhamos como os estudos posteriores citam as afirmações de um artigo. Quantos dos que citam o artigo original testam a eficácia da medida com evidências independentes?
-- Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), investigamos o que as pessoas dizem e em que circunstâncias. Em que circunstâncias e diante de quem as pessoas admitem uma falta? Quando a negam ou se calam?
+Em [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md), traduzimos para código o raciocínio de estudos já publicados em ciências sociais para verificar como os pesquisadores chegaram às suas conclusões a partir do que observaram. No exemplo acima, os registros mostram que houve menos punições. Isso basta para concluir que as pessoas cometeram menos faltas?
 
-A resposta à última pergunta pode mudar nossa maneira de interpretar os registros iniciais.
+Para expressar esse raciocínio em código, precisamos explicitar as premissas do estudo. Suponha que o pesquisador tenha partido da ideia de que a probabilidade de uma pessoa admitir a própria falta continuava a mesma. Mesmo que deixemos de lado essa premissa, continua sendo verdade que houve menos punições. Ainda podemos concluir que as pessoas cometeram menos faltas?
+
+Para responder a essa pergunta, precisamos saber de quais premissas depende cada conclusão. É com esse objetivo que estamos desenvolvendo [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md), uma linguagem de programação para a pesquisa em ciências sociais. A ideia é registrar essas relações no código e identificar quais conclusões precisam ser revistas quando uma premissa muda.
+
+Ao citar a conclusão do primeiro artigo, outros estudos podem adotar também as premissas em que ela se baseia. Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), examinamos quais artigos citam quais outros e até que ponto seus conteúdos se parecem. Entre os artigos que afirmam que a medida funcionou, quantos repetiram a conclusão inicial e quantos testaram a eficácia da medida com novos dados?
+
+Se as autoridades usam esses estudos para impor punições mais severas, precisamos reexaminar a premissa inicial. Quem vê repetidamente que só é punido quem admite a própria falta continuará a admiti-la com a mesma facilidade de antes? Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), estudamos como a psicologia das pessoas e o ambiente social influenciam o que elas dizem e escrevem.
+
+Se as pessoas escondem suas faltas com mais frequência, o número de punições pode cair ainda mais, mesmo que o número de faltas continue igual. Nesse caso, a conclusão do primeiro estudo muda as regras de punição e as novas regras mudam os registros que o próximo pesquisador vai ler.
 
 ---
 

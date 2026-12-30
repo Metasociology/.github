@@ -1,30 +1,23 @@
 # Metasociology
 
-[한국어](https://github.com/Metasociology/.github/blob/main/profile/README.md) · [English](https://github.com/Metasociology/.github/blob/main/profile/README.en.md) · **日本語** · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [Português (Brasil)](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md)
+[English](https://github.com/Metasociology/.github/blob/main/profile/README.md) · [한국어](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · **日本語** · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [Português (Brasil)](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md)
 
-**私たちは、自分が属する社会を観察しながら、その社会を変えている。**
+**社会について私たちが明らかにしたことが、その社会を変えていくとしたら、私たちはその社会をどう理解できるだろうか。**
 
-二人が同じ過ちを犯したとしよう。一人は素直に認めて謝り、もう一人は最後まで否定した。処罰されたのは、過ちを認めた人だけだった。
+Metasociology では、この問いを「[**wom問題**](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ja.md)」と呼び、四つの研究を通じて取り組んでいる。
 
-こんなことを何度も目にしたら、今度は自分が過ちを犯したとき、どうするだろうか。
+同じ過ちを犯した二人のうち、過ちを認めて謝った人だけが罰を受ける。人々がそんな場面を何度も目にしたあと、処罰の件数が減ったとしよう。過ちを犯すことが減ったのか、それとも隠すのがうまくなったのか。
 
-## 処罰の件数が減った。過ちも減ったのだろうか。
+この記録を見た研究者が、制度には効果があると結論づけたとする。その研究を根拠に罰則が強化されたらどうだろう。研究者の書いた論文も、次に人々がどう行動するかを左右するようになる。
 
-実際に過ちを犯すことが減ったのかもしれない。隠すのがうまくなったのかもしれない。共同体に失望して去る人がいて、そこに残る人々の顔ぶれが変わった可能性もある。
+## 一つの問題に取り組む四つの研究
 
-異なる経緯から同じ記録が生まれるとしたら、何を調べればその違いがわかるだろうか。[**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) では、社会科学の論文で何をどう数えたのかをコードで再現し、同じデータにどのような説明が成り立つかを調べる。
+- [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.ja.md) では、記録から何がわかるかを検討する。実際に過ちが減ったのか、表に出る過ちだけが減ったのか。両者を区別するには、さらに何を観測すればよいのか。
+- [**wom**](https://github.com/Metasociology/wom/blob/main/README.ja.md) では、推論の前提をコードで表現する方法を研究する。過ちが表に出る確率は以前と同じだという仮定を取り下げたら、どの結論を見直す必要があるのか。
+- [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) では、論文の主張が後の研究でどう引用されるかをたどる。最初の論文を引用した研究のうち、制度に効果があるという主張を独自の証拠で検証したものは何件あるのか。
+- [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) では、人がどんな条件で何を語るかを調べる。人はどんな状況で誰を前にしたときに過ちを認め、どんなときに否定したり沈黙したりするのか。
 
-過ちを犯した人がその事実を認める確率は以前と変わらないと仮定しよう。この仮定を外すと、どの結論を見直す必要があるだろうか。どの結論がどの仮定に依存しているかをコンピューターでたどれるように、プログラミング言語 [**wom**](https://github.com/Metasociology/wom/blob/main/README.ja.md) を設計している。
-
-## 研究結果をもとに制度を変えたらどうなるか。
-
-ある研究者が処罰件数の減少を根拠に「この制度のおかげで過ちが減った」と書いたとしよう。その後、複数の論文が同じ結論に達した。後の論文は最初の解釈をどのように引用したのか。新たな証拠を示したのか。[**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.ja.md) では、論文どうしの引用関係、内容の類似性、先行研究の用い方を照らし合わせる。
-
-これらの論文を根拠に処罰が厳しくなった。人々は誰の前で自分の過ちを認め、どんなときに口をつぐむだろうか。[**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.ja.md) では、人が何を語り、何を語らずにいるかを、本人の性格や動機、相手の反応、社会環境との関わりから研究する。
-
-処罰を恐れて自分の過ちを認める確率が下がったなら、最初の仮定はもう成り立たない。それでも翌年の処罰件数はさらに減るかもしれない。研究を信頼して制度を変えた結果が、その研究の結論を裏付ける証拠のように見えることになる。
-
-**人間を研究する学者もまた、人間だ。** 学術誌に掲載される訂正記事が減ったら、論文の誤りも減ったと言えるだろうか。
+最後の問いへの答えによって、冒頭の処罰記録の読み方も変わりうる。
 
 ---
 

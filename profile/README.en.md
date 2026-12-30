@@ -1,31 +1,24 @@
 # Metasociology
 
-[한국어](https://github.com/Metasociology/.github/blob/main/profile/README.md) · **English** · [日本語](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [Português (Brasil)](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md)
+**English** · [한국어](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [日本語](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · [Português (Brasil)](https://github.com/Metasociology/.github/blob/main/profile/README.pt-BR.md)
 
-**In observing the society we belong to, we change it.**
+**How can we understand a society that changes in response to what we learn about it?**
 
-Suppose two people commit the same offense. One readily admits it and apologizes. The other denies it to the end. Only the person who admits it is punished.
+This is what we at Metasociology call [**the wom problem**](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md).
 
-If you saw this happen time and again, what would you do the next time you were at fault?
+Imagine watching the same thing happen again and again. Two people commit the same offense. Only the one who admits it and apologizes is punished. In time, the number of punishments falls. Are people committing fewer offenses, or getting better at hiding them?
 
-## Fewer punishments. Fewer offenses?
+Suppose a researcher sees the records and concludes that the policy works. Officials cite the study to justify harsher penalties. Now the study itself can influence what people do the next time they are at fault.
 
-People might be committing fewer offenses. They might have become better at hiding them. Some may have grown disillusioned and left, changing the composition of the community.
+## Four ways to investigate the same problem
 
-If different processes can leave identical records, what else would we need to observe to tell them apart? In [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.en.md), we translate the measurement procedures used in social science papers into code and ask which explanations fit the same data.
+- [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.md) examines what the records can tell us. What additional observations would distinguish a change in behavior from a change in what gets reported?
+- [**wom**](https://github.com/Metasociology/wom/blob/main/README.md) explores how to express assumptions in code. If we can no longer assume that an offense is just as likely to come to light as before, which conclusions need to be reexamined?
+- [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.md) follows the claim through the literature. When later studies cite the original paper, which of them test the claim against independent evidence?
+- [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.md) studies the conditions under which people speak. Under what circumstances, and in whose presence, do people admit fault, deny it or stay silent?
 
-Suppose people are just as likely to admit fault as before. If we drop that assumption, which conclusions do we need to revisit? We are designing a programming language called [**wom**](https://github.com/Metasociology/wom/blob/main/README.en.md) so that a computer can help us trace those dependencies.
-
-## What happens when research changes policy?
-
-Suppose a researcher looks at the decline in punishments and writes, “This policy reduced wrongdoing.” Several papers reach the same conclusion. How did the later papers cite the original interpretation? What new evidence, if any, did they add? In [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.en.md), we examine which papers cite one another, how their content overlaps, and what each draws from earlier work.
-
-On the strength of those papers, policymakers impose harsher penalties. Who will people now admit fault to, and when will they keep quiet? In [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.en.md), we study how a person’s dispositions and motives, other people’s reactions, and the social setting shape what they say and what they leave unsaid.
-
-If fear of punishment makes people less likely to admit fault, our initial assumption no longer holds. Yet the number of punishments could fall again next year. The effects of a policy change inspired by the study could then look like evidence in favor of its conclusions.
-
-**Those who study human behavior are human, too.** If journals publish fewer corrections, can we conclude that papers contain fewer errors?
+The answer to that last question can change how we read the records we started with.
 
 ---
 
-[Edit history](https://github.com/Metasociology/.github/commits/main/profile/README.en.md)
+[Edit history](https://github.com/Metasociology/.github/commits/main/profile/README.md)

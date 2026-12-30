@@ -1,30 +1,23 @@
 # Metasociology
 
-[한국어](https://github.com/Metasociology/.github/blob/main/profile/README.md) · [English](https://github.com/Metasociology/.github/blob/main/profile/README.en.md) · [日本語](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · **Português (Brasil)**
+[English](https://github.com/Metasociology/.github/blob/main/profile/README.md) · [한국어](https://github.com/Metasociology/.github/blob/main/profile/README.ko.md) · [日本語](https://github.com/Metasociology/.github/blob/main/profile/README.ja.md) · [Español](https://github.com/Metasociology/.github/blob/main/profile/README.es.md) · **Português (Brasil)**
 
-**Ao observar a sociedade da qual fazemos parte, nós a transformamos.**
+**Como compreender uma sociedade que muda em resposta ao que descobrimos sobre ela?**
 
-Imagine que duas pessoas cometam a mesma infração. Uma admite o que fez sem hesitar e pede desculpas. A outra nega até o fim. Só quem admitiu a infração recebe uma punição.
+Na Metasociology, chamamos essa questão de “[**O problema wom**](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.pt-BR.md)”. Quatro projetos de pesquisa se dedicam a estudá-la.
 
-Se você visse isso acontecer repetidas vezes, o que faria na próxima vez que cometesse uma infração?
+Imagine que, em uma comunidade, as pessoas vejam a mesma cena se repetir. Duas pessoas cometem a mesma falta e só quem a admite e pede desculpas recebe uma punição. Com o tempo, o número de punições cai. As pessoas passaram a cometer menos faltas ou aprenderam a escondê-las melhor?
 
-## O número de punições caiu. E o de infrações?
+Suponha que um pesquisador examine esses registros e conclua que a medida funciona. As autoridades usam o estudo para justificar punições mais severas. Agora o próprio estudo pode influenciar a maneira como as pessoas vão agir da próxima vez que cometerem uma falta.
 
-Talvez as pessoas estejam cometendo menos infrações ou tenham aprendido a escondê-las melhor. Também é possível que algumas tenham se decepcionado com a comunidade e ido embora, mudando a composição do grupo.
+## Quatro maneiras de investigar o mesmo problema
 
-Se processos diferentes podem deixar registros idênticos, o que mais precisamos observar para distingui-los? Em [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md), reproduzimos em código o que se conta e como se faz a contagem em estudos de ciências sociais. Assim, examinamos quais explicações são compatíveis com os mesmos dados.
+- Em [**wom-research**](https://github.com/Metasociology/wom-research/blob/main/README.pt-BR.md), examinamos o que se pode inferir dos registros. O que mais precisamos observar para saber se houve menos faltas ou se apenas diminuiu o número de faltas que vieram à tona?
+- Em [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md), estudamos como expressar em código as premissas de um raciocínio. Se deixarmos de supor que a probabilidade de uma falta vir à tona continua a mesma, quais conclusões precisamos rever?
+- Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), acompanhamos como os estudos posteriores citam as afirmações de um artigo. Quantos dos que citam o artigo original testam a eficácia da medida com evidências independentes?
+- Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), investigamos o que as pessoas dizem e em que circunstâncias. Em que circunstâncias e diante de quem as pessoas admitem uma falta? Quando a negam ou se calam?
 
-Suponha que a probabilidade de uma pessoa admitir uma infração que cometeu continue a mesma. Se deixarmos de lado essa hipótese, quais conclusões precisamos rever? Estamos desenvolvendo uma linguagem de programação chamada [**wom**](https://github.com/Metasociology/wom/blob/main/README.pt-BR.md) para rastrear, com a ajuda do computador, de quais hipóteses depende cada conclusão.
-
-## O que acontece quando uma pesquisa leva a uma mudança nas regras?
-
-Imagine que, com base na queda do número de punições, um pesquisador escreva que “essas regras levaram as pessoas a cometer menos infrações”. Vários artigos chegam depois à mesma conclusão. Como eles citam a interpretação original? Apresentam novas evidências? Em [**Black Box et al.**](https://github.com/Metasociology/black-box-et-al/blob/main/README.pt-BR.md), comparamos quais artigos citam uns aos outros, em que medida seus conteúdos se assemelham e como cada um utiliza pesquisas anteriores.
-
-Com base nesses estudos, a comunidade adota punições mais severas. Diante de quem as pessoas vão admitir o que fizeram? Quando vão preferir ficar em silêncio? Em [**Words & Conditions**](https://github.com/Metasociology/words-and-conditions/blob/main/README.pt-BR.md), estudamos como o jeito de ser e as motivações de cada pessoa, as reações dos outros e o ambiente social influenciam o que se diz e o que se cala.
-
-Se o medo da punição diminui a probabilidade de as pessoas admitirem o que fizeram, a hipótese inicial deixa de valer. Ainda assim, no ano seguinte, o número de punições pode cair ainda mais. O efeito de uma mudança nas regras motivada pela confiança na pesquisa pode parecer uma evidência a favor das conclusões dessa mesma pesquisa.
-
-**Quem estuda o ser humano também é humano.** Se as revistas científicas publicam menos correções, podemos concluir que os artigos contêm menos erros?
+A resposta à última pergunta pode mudar nossa maneira de interpretar os registros iniciais.
 
 ---
 

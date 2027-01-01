@@ -8,6 +8,8 @@ Metasociology에서는 이 물음을 ‘[**wom 문제**](https://github.com/Meta
 
 같은 잘못을 저지른 두 사람 중 잘못을 인정하고 사과한 사람만 처벌받는 모습을 사람들이 거듭 지켜봤다고 하자. 그 뒤 처벌 건수가 줄었다. 사람들은 잘못을 덜 저지르게 됐을까, 아니면 잘못을 더 잘 숨기게 됐을까?
 
+끝까지 부인한 사람은 처벌을 피했다. 그 모습을 보고 자기 잘못을 숨기기로 한 사람도, 그런 공동체에 환멸을 느껴 떠난 사람도 있을 수 있다.
+
 그 기록을 본 연구자가 “처벌 덕분에 잘못이 줄었다”고 결론 내렸다고 하자. 그 연구를 근거로 처벌을 강화하면, 연구자가 쓴 논문도 사람들이 다음에 어떻게 행동할지에 영향을 미친다.
 
 <a id="하나의-문제를-다루는-네-연구"></a>
@@ -28,6 +30,8 @@ Metasociology에서는 이 물음을 ‘[**wom 문제**](https://github.com/Meta
 
 이런 질문에 답하려면 어떤 결론이 어떤 가정에 의존하는지 알아야 한다. 우리는 그 관계를 코드로 기록하고 가정이 바뀔 때 다시 검토할 결론을 찾을 수 있도록 사회과학 연구용 프로그래밍 언어 [wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.ko.md#name-and-scope)을 설계하고 있다.
 
+AI가 이 기록을 분석한다면, 그 가정을 누가 보탰는지도 중요하다. 연구자는 AI가 내놓은 결론의 근거를 확인하고, AI가 그 결론에 따라 어디까지 행동해도 되는지 정할 수 있어야 한다.
+
 ### 세 번째 갈래 · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.ko.md)
 
 다른 논문들이 첫 논문의 결론을 인용하면서 그 가정까지 받아들일 수 있다. 우리는 논문들이 무엇을 인용하고 그 내용을 어떻게 쓰는지 살핀다. 처벌 덕분에 잘못이 줄었다고 쓴 논문 가운데 몇 편이 첫 논문의 결론을 되풀이했고, 몇 편이 새 자료로 그 주장을 검증했을까? 현재 공개한 자료는 연구 설계와 합성 예제다.
@@ -40,4 +44,4 @@ Metasociology에서는 이 물음을 ‘[**wom 문제**](https://github.com/Meta
 
 ---
 
-[편집 기록](https://github.com/Metasociology/.github/commits/main/profile/README.ko.md) · [문안과 검토 과정](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#ko-dec31-edit)
+[편집 기록](https://github.com/Metasociology/.github/commits/main/profile/README.ko.md) · [문안과 검토 과정](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#ko-meaning)

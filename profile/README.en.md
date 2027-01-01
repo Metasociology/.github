@@ -8,6 +8,8 @@ This is what we at Metasociology call [**the wom problem**](https://github.com/M
 
 Imagine watching the same thing happen again and again. Two people commit the same offense. Only the one who admits it and apologizes is punished. In time, the number of punishments falls. Are people committing fewer offenses, or getting better at hiding them?
 
+The person who denied it to the end went unpunished. Some of those who saw this might decide to hide their own mistakes. Others might lose faith in the community and leave.
+
 Suppose a researcher reads the records and concludes that punishment led to fewer offenses. If officials use that study to justify harsher penalties, the paper itself may influence how people act the next time they are at fault.
 
 <a id="four-ways-to-investigate-the-same-problem"></a>
@@ -28,6 +30,8 @@ Suppose one assumption was that people were just as likely as before to admit fa
 
 To answer that question, we need to know which conclusions depend on which assumptions. We are designing [wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.md#name-and-scope), a programming language for social science research, to record those dependencies in code and help researchers identify which conclusions to revisit when an assumption changes.
 
+If an AI analyzes the records, it also matters who introduced the assumption. Researchers need to be able to check the grounds for the AI’s conclusion and decide how far it may go in acting on it.
+
 ### Third line of research · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.md)
 
 Papers that cite the first study may take its assumptions for granted. We examine what later papers cite and how they use it. Of the papers claiming that punishment led to fewer offenses, how many repeated the original conclusion and how many tested it with new data? We have published the research design and examples using synthetic data.
@@ -40,4 +44,4 @@ If people hide their offenses more often, the number of punishments can fall fur
 
 ---
 
-[Edit history](https://github.com/Metasociology/.github/commits/main/profile/README.md) · [Writing and review](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#en-dec31-edit)
+[Edit history](https://github.com/Metasociology/.github/commits/main/profile/README.md) · [Writing and review](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#en-meaning)

@@ -8,6 +8,8 @@ En Metasociology llamamos a esta cuestión «[**el problema wom**](https://githu
 
 Imaginemos que en una comunidad se repite la misma escena. Dos personas cometen la misma falta y solo recibe una sanción quien la reconoce y pide disculpas. Con el tiempo se imponen menos sanciones. ¿Se cometen menos faltas o se ha aprendido a ocultarlas mejor?
 
+Quien negó la falta hasta el final quedó sin sanción. Al verlo, algunas personas quizá decidieran ocultar sus propias faltas. Otras pudieron perder la confianza en la comunidad y marcharse.
+
 Supongamos que alguien examina esos registros y concluye que las sanciones hicieron que se cometieran menos faltas. Si las autoridades se basan en ese estudio para endurecer las sanciones, el propio artículo puede influir en cómo actuará la gente la próxima vez que cometa una falta.
 
 <a id="cuatro-formas-de-investigar-un-mismo-problema"></a>
@@ -28,6 +30,8 @@ Imaginemos que el estudio da por hecho que la probabilidad de admitir una falta 
 
 Para responder, necesitamos saber de qué supuestos depende cada conclusión. Estamos diseñando [wom](https://github.com/Metasociology/wom-research/blob/main/references/wom-problem/README.es.md#name-and-scope), un lenguaje de programación para la investigación en ciencias sociales con el que buscamos registrar esas relaciones en el código e identificar qué conclusiones habrá que revisar cuando cambie un supuesto.
 
+Si una IA analiza los registros, también importa quién introdujo el supuesto. Quienes investigan deben poder comprobar en qué se basa la conclusión de la IA y decidir hasta dónde puede actuar la IA a partir de ella.
+
 ### Tercera línea de investigación · [Black Box et al.](https://github.com/Metasociology/black-box-et-al/blob/main/README.es.md)
 
 Los artículos que citan la conclusión del primer estudio pueden adoptar también sus supuestos. Examinamos qué citan y cómo lo utilizan. De los artículos que atribuyen a las sanciones la disminución de las faltas, ¿cuántos repitieron la conclusión inicial y cuántos la pusieron a prueba con datos nuevos? Hemos publicado el diseño del estudio y ejemplos con datos sintéticos.
@@ -40,4 +44,4 @@ Si la gente oculta sus faltas con mayor frecuencia, el número de sanciones pued
 
 ---
 
-[Historial de cambios](https://github.com/Metasociology/.github/commits/main/profile/README.es.md) · [Redacción y revisión](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#es-dec31-edit)
+[Historial de cambios](https://github.com/Metasociology/.github/commits/main/profile/README.es.md) · [Redacción y revisión](https://github.com/Metasociology/wom-research/blob/main/RESEARCH.md#es-meaning)
